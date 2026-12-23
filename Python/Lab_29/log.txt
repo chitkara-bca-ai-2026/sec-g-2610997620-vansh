@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Loaded sales_data.csv with pd.read_csv() using Path(__file__).with_name() and filtered transactions by minimum amount and city.
+
+2. Errors Faced:
+- Error: Relative path failed when running the script from a different working directory.
+  Fix: Used Path(__file__).with_name("sales_data.csv") to resolve the CSV next to the script.
+
+3. Output:
+Displayed matching sales transactions and counts for the given amount and city filters.

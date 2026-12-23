@@ -1,0 +1,11 @@
+﻿Lab Reflection:
+1. Approach:
+Parsed comma-separated 
+ame,marks lines from student_marks.txt, converted marks to float, and calculated the class average.
+
+2. Errors Faced:
+- Error: ValueError if a line in the text file had missing commas or invalid numbers.
+  Fix: Added checks for empty lines, comma presence, and a try/except around loat().
+
+3. Output:
+Displayed all student mark records and the computed average score.

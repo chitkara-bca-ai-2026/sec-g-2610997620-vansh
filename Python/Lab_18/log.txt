@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Implemented recursive actorial(n) and ibonacci(n) functions with base cases and input validation in the menu loop.
+
+2. Errors Faced:
+- Error: RecursionError for large inputs or negative numbers.
+  Fix: Added a non-negative integer check and upper bounds (500 for factorial, 30 for Fibonacci).
+
+3. Output:
+Computed factorials and Fibonacci sequences cleanly for valid inputs.

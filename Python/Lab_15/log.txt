@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Used a nested dictionary keyed by roll number to store each student's name, branch, semester, and marks list, with a menu to view, search, register, update, and delete records.
+
+2. Errors Faced:
+- Error: KeyError when searching for a roll number that was not in the dictionary.
+  Fix: Used students.get(roll) and checked for None before displaying details.
+
+3. Output:
+Tested searching, registering, updating marks, and deleting student records without errors.

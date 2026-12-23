@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Used append mode ("a") in ppend_entry to add new lines to daily_log.txt without overwriting existing entries, and splitlines() to display numbered logs.
+
+2. Errors Faced:
+- Error: Empty lines were being appended when pressing Enter without typing anything.
+  Fix: Added if not entry.strip(): validation before writing to the file.
+
+3. Output:
+Appended multiple daily log entries and displayed the numbered log book correctly.

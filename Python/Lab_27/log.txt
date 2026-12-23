@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Took numeric values into a NumPy array and computed sum, mean, min, max, variance, standard deviation, and values above the mean.
+
+2. Errors Faced:
+- Error: Entering 0 or negative count caused empty array errors on min() and max().
+  Fix: Added a while count < 1: loop to enforce a positive count.
+
+3. Output:
+Printed all statistical metrics, variation label, and values above the mean.

@@ -1,0 +1,13 @@
+﻿Lab Reflection:
+1. Approach:
+Used with open(..., "w") and with open(..., "r") inside write_notes and ead_notes functions to save and read text from 
+otes.txt.
+
+2. Errors Faced:
+- Error: FileNotFoundError when trying to view notes before creating 
+otes.txt.
+  Fix: Checked os.path.exists(filename) first and returned a helpful message.
+
+3. Output:
+Saved notes and read them back from 
+otes.txt successfully.

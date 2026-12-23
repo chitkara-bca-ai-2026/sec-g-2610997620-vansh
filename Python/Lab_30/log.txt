@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Loaded campus_sales.csv with Pandas, computed mean, max, and min for Units_Sold and Revenue, and used idxmax()/idxmin() to find the highest and lowest records.
+
+2. Errors Faced:
+- Error: KeyError if the user typed an invalid column name.
+  Fix: Added a while column not in columns: loop to validate the selected column.
+
+3. Output:
+Printed summary statistics and the highest/lowest records for the chosen column.

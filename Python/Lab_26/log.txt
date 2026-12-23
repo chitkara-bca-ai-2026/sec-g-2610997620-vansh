@@ -1,0 +1,11 @@
+﻿Lab Reflection:
+1. Approach:
+Created a 4x4 NumPy grid using 
+p.arange(10, 161, 10).reshape(4, 4) and practiced indexing, slicing, copying, brightness adjustment, transpose, and flattening.
+
+2. Errors Faced:
+- Error: Modifying a sliced crop directly changed the original grid too.
+  Fix: Used .copy() when creating crop = grid[:2, :2].copy().
+
+3. Output:
+Verified indexing, crop adjustment without mutating the original grid, reshape, and flatten outputs.

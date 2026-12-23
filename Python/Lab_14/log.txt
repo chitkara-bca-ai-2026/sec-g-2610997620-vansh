@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Stored each book as a tuple inside a list and used sets for unique library categories and the student wishlist to find missing categories.
+
+2. Errors Faced:
+- Error: Tried modifying a tuple element directly and got a TypeError.
+  Fix: Kept book records as immutable tuples and appended new tuples to the list instead.
+
+3. Output:
+Displayed cataloged books, added new records, and ran the category gap analysis successfully.

@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Created separate helper functions for arithmetic operations (add, subtract, multiply, divide, modulus, power) and a menu-driven calculator loop.
+
+2. Errors Faced:
+- Error: ZeroDivisionError when dividing or taking modulus by 0.
+  Fix: Returned None when the divisor is 0 and handled it in the output check.
+
+3. Output:
+Tested all operations including edge cases like division by zero and got expected results.

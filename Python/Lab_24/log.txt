@@ -1,0 +1,11 @@
+﻿Lab Reflection:
+1. Approach:
+Used Python's csv module (csv.writer and csv.DictReader) to initialize and analyze students_data.csv.
+
+2. Errors Faced:
+- Error: Blank lines appeared when writing CSV rows on Windows.
+  Fix: Opened the file with 
+ewline="" as recommended for csv.writer.
+
+3. Output:
+Read student records from students_data.csv and ran result analysis cleanly.

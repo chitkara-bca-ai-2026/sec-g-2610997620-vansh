@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Wrote calculate_results, display_student, and dd_student functions to manage student marks in a dictionary and compute total and average percentage.
+
+2. Errors Faced:
+- Error: Accepted invalid marks outside 0-100 during input.
+  Fix: Added validation to ensure exactly 3 integer marks between 0 and 100 are entered.
+
+3. Output:
+Added new students and displayed formatted totals and averages accurately.

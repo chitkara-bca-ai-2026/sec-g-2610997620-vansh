@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Read eport.txt line by line and used regex/string matching to search for a user-entered keyword across the file.
+
+2. Errors Faced:
+- Error: Searching an empty keyword matched every line.
+  Fix: Stripped the keyword and returned early with an error message if it was empty.
+
+3. Output:
+Searched keywords in eport.txt and displayed matching lines accurately.

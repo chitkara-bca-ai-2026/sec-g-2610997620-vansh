@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Read all lines from document.txt using eadlines(), then counted lines, split words for word count, and stripped newline characters for character count.
+
+2. Errors Faced:
+- Error: Newline characters (\n) were getting counted in the character count.
+  Fix: Used line.rstrip("\r\n") before taking len().
+
+3. Output:
+Printed accurate line, word, and character statistics for document.txt.

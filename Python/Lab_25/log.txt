@@ -1,0 +1,13 @@
+﻿Lab Reflection:
+1. Approach:
+Collected float readings into a NumPy array and inspected 
+dim, shape, size, dtype, and 
+p.zeros().
+
+2. Errors Faced:
+- Error: Non-numeric or 
+an/inf inputs caused invalid array calculations.
+  Fix: Used a validation loop with math.isfinite(value) in ead_number().
+
+3. Output:
+Displayed array properties and baseline zeros array for the entered readings.

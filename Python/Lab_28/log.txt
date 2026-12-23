@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Built a Pandas DataFrame of employee records, computed average/min/max salary, added a 10% Bonus column, and filtered rows by department.
+
+2. Errors Faced:
+- Error: Department filter failed when input casing didn't match (e.g. it vs IT).
+  Fix: Used .str.casefold() == department.casefold() for case-insensitive matching.
+
+3. Output:
+Displayed employee table, salary stats, bonus column, and filtered department rows.

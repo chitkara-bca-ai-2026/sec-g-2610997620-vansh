@@ -1,0 +1,10 @@
+﻿Lab Reflection:
+1. Approach:
+Used a Python list to store inventory items and a while True menu loop with append(), remove(), and sort() for viewing, adding, removing, and sorting items.
+
+2. Errors Faced:
+- Error: ValueError when trying to remove an item that was not in the list.
+  Fix: Added an if item in inventory: check before calling inventory.remove(item).
+
+3. Output:
+Tested adding, sorting, and removing items from the inventory menu and everything worked properly.
